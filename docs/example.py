@@ -18,6 +18,8 @@ class SquareToCircle(Scene):
         # circle.insert_n_curves(10)
         # self.play(circle.animate.apply_complex_function(lambda z: z**2))
 
+        #self.embed()
+
 class SquareToCircleEmbed(Scene):
     def construct(self):
         circle = Circle()
